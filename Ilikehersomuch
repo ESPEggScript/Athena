@@ -1,0 +1,6 @@
+print("GXScript Hub TEST - executor works")
+if game.Players.LocalPlayer then
+    print("LocalPlayer found:", game.Players.LocalPlayer.Name)
+else
+    print("No LocalPlayer found")
+end
